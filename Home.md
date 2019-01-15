@@ -42,6 +42,8 @@ a different tense as a different word).
 5. A priority system for synonyms, most used > least used.
 
 6. Semi-automatic paraphrasing option (with some degree of control)
+
+7. User interface and more user controls: adding/searching keys/synonyms, swapping dictionaries.
 ### Advanced
 1. Sentence structure rules/recognition
 ## Disclaimers
